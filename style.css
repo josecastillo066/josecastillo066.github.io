@@ -110,6 +110,9 @@ footer { text-align: center; padding: 16px; border-top: 3px solid var(--purple);
 
 /* Desktop */
 @media (min-width: 1100px) {
+  body { font-size: 1.15rem; }
+  section { max-width: 1300px; padding: 24px 32px; }
   .gallery { grid-template-columns: repeat(3, 1fr); }
 }
+
 
