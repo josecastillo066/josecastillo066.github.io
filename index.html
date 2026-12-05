@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Jose Castillo">
+  <title>Jose Castillo Student Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <p class="logo">Jose Castillo</p>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <nav id="nav-menu" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme-button">Light Mode</button>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="hero">
+      <img src="images/profile.jpg" alt="Photo of Jose Castillo" width="400" height="400">
+      <div>
+        <h1>Hi, I'm Jose Castillo</h1>
+        <p>I am a student at FIU and this is my portfolio.</p>
+        <a href="#projects" class="button">View My Projects</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am studying Cybersecurity at Florida International University. I like technology and learning how things work.</p>
+      <p>My current goal is to graduate from FIU.</p>
+      <h3>My Interests</h3>
+      <ul>
+        <li>I like watching shows and playing games.</li>
+        <li>I love animals.</li>
+        <li>Learning new things</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <table>
+        <caption>My technical skills</caption>
+        <thead>
+          <tr><th scope="col">Skill</th><th scope="col">Level</th><th scope="col">Used For</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">HTML</th><td>Intermediate</td><td>Page structure</td></tr>
+          <tr><th scope="row">CSS</th><td>Beginner</td><td>Layout and design</td></tr>
+          <tr><th scope="row">JavaScript</th><td>Beginner</td><td>Interactive features</td></tr>
+          <tr><th scope="row">Git</th><td>Beginner</td><td>Version control</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>All fields are required. 
+        This does not send a real message.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required minlength="2" maxlength="50" autocomplete="name" aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required maxlength="80" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" autocomplete="email" aria-describedby="email-error">
+        <p class="error" id="email-error"></p>
+
+        <label for="reason">Reason for contact</label>
+        <select id="reason" name="reason" required aria-describedby="reason-error">
+          <option value="">Choose one</option>
+          <option value="question">Question</option>
+          <option value="project">Project</option>
+        </select>
+        <p class="error" id="reason-error"></p>
+
+        <label for="date">Preferred reply date</label>
+        <input type="date" id="date" name="date" required aria-describedby="date-error">
+        <p class="error" id="date-error"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="10" maxlength="500" aria-describedby="message-error"></textarea>
+        <p class="error" id="message-error"></p>
+
+        <label class="check" for="agree">
+          <input type="checkbox" id="agree" name="agree" required aria-describedby="agree-error">
+          I agree to be contacted back
+        </label>
+        <p class="error" id="agree-error"></p>
+
+        <button type="submit">Send Message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>COP3835 Final Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
